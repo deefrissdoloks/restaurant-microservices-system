@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 240" width="1000" height="240">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d0805"/><stop offset=".55" stop-color="#1a0f0a"/><stop offset="1" stop-color="#2a1608"/></linearGradient>
+<linearGradient id="tt" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffb547"/><stop offset=".55" stop-color="#ff8a4c"/><stop offset="1" stop-color="#ff6fd0"/></linearGradient>
+<filter id="g" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<pattern id="dt" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#ffb547" opacity=".16"/></pattern>
+</defs>
+<rect width="1000" height="240" rx="18" fill="url(#bg)"/><rect width="1000" height="240" rx="18" fill="url(#dt)"/>
+<g fill="none" stroke="#5a3418" stroke-width="1.4" stroke-dasharray="4 7">
+<path d="M600 50 H760 V90 H920"/><path d="M620 200 H780 V160 H920"/></g>
+<g stroke="#ffb547" stroke-opacity=".7" fill="#120a06" stroke-width="1.5">
+<rect x="904" y="72" width="34" height="34" rx="7"/><rect x="904" y="142" width="34" height="34" rx="7"/></g>
+<circle r="5" fill="#ffb547" filter="url(#g)"><animateMotion dur="4.5s" repeatCount="indefinite" path="M600 50 H760 V90 H920"/></circle>
+<circle r="4" fill="#ff6fd0" filter="url(#g)"><animateMotion dur="5.5s" repeatCount="indefinite" path="M620 200 H780 V160 H920"/></circle>
+<text x="44" y="34" font-family="monospace" font-size="13" fill="#ffb547">~/restaurant-microservices</text>
+<text x="44" y="110" font-family="sans-serif" font-size="50" font-weight="800" fill="url(#tt)">Platform Microservices</text>
+<text x="44" y="150" font-family="sans-serif" font-size="50" font-weight="800" fill="#fff4e6">Restoran</text>
+<text x="44" y="188" font-family="monospace" font-size="16" fill="#e8d2b8">API Gateway · Nginx · Docker · React · Node.js</text>
+<g font-family="monospace" font-size="12">
+<rect x="44" y="206" width="124" height="26" rx="13" fill="none" stroke="#61dafb" stroke-opacity=".8"/><text x="58" y="223" fill="#61dafb">React</text>
+<rect x="180" y="206" width="132" height="26" rx="13" fill="none" stroke="#339933" stroke-opacity=".8"/><text x="194" y="223" fill="#7fd07f">Node.js</text>
+<rect x="324" y="206" width="104" height="26" rx="13" fill="none" stroke="#2496ed" stroke-opacity=".8"/><text x="338" y="223" fill="#5ab8ff">Docker</text>
+</g></svg>
