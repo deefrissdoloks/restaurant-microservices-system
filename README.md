@@ -1,116 +1,127 @@
-# 🍽️ Platform Microservices Restoran
+<div align="center">
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Architecture-Microservices-blue?style=for-the-badge&logo=docker" />
-  <img src="https://img.shields.io/badge/Frontend-React-61DAFB?style=for-the-badge&logo=react" />
-  <img src="https://img.shields.io/badge/Backend-Node.js-339933?style=for-the-badge&logo=node.js" />
-  <img src="https://img.shields.io/badge/Gateway-API_Gateway-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Proxy-Nginx-009639?style=for-the-badge&logo=nginx" />
-  <img src="https://img.shields.io/badge/Container-Docker-2496ED?style=for-the-badge&logo=docker" />
-</p>
+![Platform Microservices Restoran](assets/header.svg)
 
-<p align="center">
-  Platform manajemen restoran terdistribusi menggunakan Arsitektur Microservices,<br/>
-  routing API Gateway, reverse proxy Nginx, kontainerisasi Docker, dan monitoring realtime.
-</p>
+<br>
+
+![Architecture](https://img.shields.io/badge/Architecture-Microservices-0b1422?style=for-the-badge&logo=docker&logoColor=2496ED)
+![Frontend](https://img.shields.io/badge/Frontend-React-0b1422?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Backend](https://img.shields.io/badge/Backend-Node.js-0b1422?style=for-the-badge&logo=nodedotjs&logoColor=339933)
+![Gateway](https://img.shields.io/badge/Gateway-API_Gateway-0b1422?style=for-the-badge&logoColor=ff8a4c)
+![Proxy](https://img.shields.io/badge/Proxy-Nginx-0b1422?style=for-the-badge&logo=nginx&logoColor=009639)
+![Container](https://img.shields.io/badge/Container-Docker-0b1422?style=for-the-badge&logo=docker&logoColor=2496ED)
+
+<br>
+
+**Platform manajemen restoran terdistribusi** dengan arsitektur microservices,
+routing API Gateway, reverse proxy Nginx, kontainerisasi Docker, dan monitoring.
+
+<br>
+
+[Repository](https://github.com/defrisdoloksaribu/restaurant-microservices-system) · [Portfolio](https://deefrissdoloks.github.io/defris-dolokaribu-portfolio/) · [Email](mailto:defrisdoloksaribu@gmail.com)
+
+</div>
 
 ---
 
-## 📌 Daftar Isi
+## 📑 Daftar Isi
 
-* [Gambaran Umum](#-gambaran-umum)
-* [Apa itu Microservices?](#-apa-itu-microservices)
-* [Arsitektur Sistem](#-arsitektur-sistem)
-* [Daftar Layanan](#-daftar-layanan)
-* [Teknologi yang Digunakan](#-teknologi-yang-digunakan)
-* [Struktur Proyek](#-struktur-proyek)
-* [Fitur-Fitur](#-fitur-fitur)
-* [Panduan Instalasi](#-panduan-instalasi)
-* [Cara Menjalankan Proyek](#-cara-menjalankan-proyek)
-* [Akses Aplikasi](#-akses-aplikasi)
-* [Endpoint API](#-endpoint-api)
-* [Perintah Docker](#-perintah-docker)
-* [Konsep Skalabilitas](#-konsep-skalabilitas)
-* [Roadmap Pengembangan](#-roadmap-pengembangan)
-* [Troubleshooting](#-troubleshooting)
-* [Kontributor](#-kontributor)
-* [Lisensi](#-lisensi)
+- [✨ Gambaran Umum](#-gambaran-umum)
+- [🧩 Apa itu Microservices?](#-apa-itu-microservices)
+- [🧠 Arsitektur Sistem](#-arsitektur-sistem)
+- [🚀 Daftar Layanan](#-daftar-layanan)
+- [🛠️ Teknologi yang Digunakan](#️-teknologi-yang-digunakan)
+- [📂 Struktur Proyek](#-struktur-proyek)
+- [🔥 Fitur-Fitur](#-fitur-fitur)
+- [⚙️ Panduan Instalasi](#️-panduan-instalasi)
+- [▶️ Cara Menjalankan Proyek](#️-cara-menjalankan-proyek)
+- [🌍 Akses Aplikasi](#-akses-aplikasi)
+- [🔌 Endpoint API](#-endpoint-api)
+- [🐳 Perintah Docker](#-perintah-docker)
+- [📈 Konsep Skalabilitas](#-konsep-skalabilitas)
+- [🗺️ Roadmap Pengembangan](#️-roadmap-pengembangan)
+- [🔧 Troubleshooting](#-troubleshooting)
+- [👨‍💻 Kontributor](#-kontributor)
+- [📞 Kontak](#-kontak)
+- [📄 Lisensi](#-lisensi)
 
 ---
 
 ## ✨ Gambaran Umum
 
-**Platform Microservices Restoran** adalah sistem terdistribusi yang dirancang untuk mensimulasikan ekosistem restoran yang dapat diskalakan menggunakan prinsip-prinsip arsitektur cloud-native modern.
+**Platform Microservices Restoran** adalah sistem terdistribusi yang dirancang untuk mensimulasikan ekosistem restoran yang dapat diskalakan, dengan prinsip arsitektur cloud-native modern.
 
-Aplikasi ini dipisahkan menjadi layanan-layanan independen sehingga setiap komponen dapat dikembangkan, di-deploy, dan diskalakan secara terpisah tanpa mengganggu layanan lainnya.
+Aplikasi ini dipisah menjadi layanan-layanan independen. Setiap komponen bisa dikembangkan, di-deploy, dan diskalakan sendiri tanpa mengganggu layanan lain.
 
 ### 🎯 Tujuan Utama Proyek
 
 | Tujuan | Keterangan |
 |--------|------------|
-| **Modularitas** | Membangun arsitektur backend yang terpisah-pisah berdasarkan domain bisnis |
-| **Skalabilitas** | Kemampuan untuk menambah kapasitas sistem dengan mudah |
-| **Maintainability** | Memudahkan pemeliharaan kode karena setiap service terpisah |
+| **Modularitas** | Membangun arsitektur backend yang terpisah berdasarkan domain bisnis |
+| **Skalabilitas** | Kemampuan menambah kapasitas sistem dengan mudah |
+| **Maintainability** | Memudahkan pemeliharaan karena setiap service terpisah |
 | **Teknologi Modern** | Menggunakan Docker, API Gateway, dan Nginx |
-| **Monitoring** | Menyediakan pemantauan infrastruktur secara real-time |
+| **Monitoring** | Menyediakan pemantauan infrastruktur |
 
 ---
 
 ## 🧩 Apa itu Microservices?
 
-### Penjelasan Sederhana
+<details open>
+<summary><b>Penjelasan sederhana dengan analogi restoran</b></summary>
 
 Bayangkan sebuah restoran besar yang memiliki:
+
 - **Dapur** → Menu Service
-- **Kasir** → Payment Service  
+- **Kasir** → Payment Service
 - **Pelayan** → Order Service
-- **Manager** → User Service
+- **Manajer** → User Service
 - **Supervisor** → Monitoring Service
 
-Setiap bagian bekerja **secara independen** tetapi **saling berkomunikasi** untuk menjalankan restoran dengan baik.
+Setiap bagian bekerja **secara independen**, tetapi **saling berkomunikasi** untuk menjalankan restoran dengan baik.
 
-### Keuntungan Microservices
+</details>
 
-✅ **Isolasi Kesalahan** - Jika satu service error, yang lain tetap jalan  
-✅ **Pengembangan Paralel** - Tim berbeda bisa kerjakan service berbeda  
-✅ **Skalabilitas Fleksibel** - Hanya scale service yang membutuhkan  
-✅ **Teknologi Beragam** - Setiap service bisa pakai bahasa berbeda  
-✅ **Deploy Independen** - Update satu service tanpa ganggu yang lain  
+### ✅ Keuntungan Microservices
 
-### Perbandingan dengan Monolith
+- **Isolasi kesalahan**: jika satu service error, yang lain tetap berjalan
+- **Pengembangan paralel**: tim berbeda bisa mengerjakan service berbeda
+- **Skalabilitas fleksibel**: hanya scale service yang membutuhkan
+- **Teknologi beragam**: setiap service bisa memakai bahasa berbeda
+- **Deploy independen**: update satu service tanpa mengganggu yang lain
+
+### ⚖️ Perbandingan dengan Monolith
 
 | Aspek | Monolith | Microservices |
 |-------|----------|---------------|
 | **Struktur** | Satu aplikasi besar | Banyak aplikasi kecil |
 | **Deployment** | Deploy semua sekaligus | Deploy per service |
 | **Scaling** | Scale seluruh aplikasi | Scale service tertentu |
-| **Technology** | Satu tech stack | Bisa beda-beda |
-| **Complexity** | Simpel di awal | Kompleks di awal |
-| **Maintenance** | Sulit saat besar | Lebih mudah |
+| **Technology** | Satu tech stack | Bisa berbeda-beda |
+| **Complexity** | Sederhana di awal | Kompleks di awal |
+| **Maintenance** | Sulit saat membesar | Lebih mudah |
 
 ---
 
 ## 🧠 Arsitektur Sistem
 
-### Diagram Alur
-
 ```mermaid
 flowchart TB
     Client[👤 Pengguna/Browser]
-    
-    subgraph "Entry Point"
+
+    subgraph EP["Entry Point"]
         Nginx[🔒 Nginx Reverse Proxy<br/>Port 80]
     end
-    
-    subgraph "API Layer"
+
+    subgraph API["API Layer"]
         Gateway[🚪 API Gateway<br/>Port 8080]
     end
-    
-    subgraph "Frontend Layer"
+
+    subgraph FE["Frontend Layer"]
         Frontend[⚛️ React Frontend<br/>Port 5000]
     end
-    
-    subgraph "Microservices Layer"
+
+    subgraph MS["Microservices Layer"]
         User[👥 User Service<br/>Port 3000]
         Menu[📋 Menu Service<br/>Port 3002]
         Order1[📦 Order Service 1<br/>Port 3001]
@@ -118,18 +129,18 @@ flowchart TB
         Payment[💳 Payment Service<br/>Port 3003]
         Monitor[📊 Monitoring Service<br/>Port 3004]
     end
-    
+
     Client --> Nginx
     Nginx --> Frontend
     Nginx --> Gateway
-    
+
     Gateway --> User
     Gateway --> Menu
     Gateway --> Order1
     Gateway --> Order2
     Gateway --> Payment
     Gateway --> Monitor
-    
+
     style Nginx fill:#009639,color:#fff
     style Gateway fill:#ff6b35,color:#fff
     style Frontend fill:#61DAFB,color:#000
@@ -145,183 +156,169 @@ flowchart TB
 
 | Komponen | Fungsi | Analogi |
 |----------|--------|---------|
-| **Nginx** | Reverse proxy yang menerima semua request dari luar | Satpam depan restoran |
-| **API Gateway** | Routing request ke service yang tepat | Resepsionis yang arahkan tamu |
-| **Frontend** | Antarmuka pengguna berbasis React | Menu digital untuk pelanggan |
-| **User Service** | Kelola data pengguna, login, registrasi | Bagian membership |
-| **Menu Service** | Kelola menu makanan dan minuman | Bagian dapur untuk daftar menu |
-| **Order Service** | Proses pesanan (ada 2 instance untuk load balancing) | Pelayan yang terima pesanan |
-| **Payment Service** | Proses pembayaran | Kasir |
-| **Monitoring** | Pantau kesehatan semua service | Manager yang awasi semua |
+| **Nginx** | Reverse proxy yang menerima semua request dari luar | 🛡️ Satpam depan restoran |
+| **API Gateway** | Meneruskan request ke service yang tepat | 🛎️ Resepsionis |
+| **Frontend** | Antarmuka pengguna berbasis React | 📱 Menu digital pelanggan |
+| **User Service** | Kelola data pengguna, login, registrasi | 🪪 Bagian membership |
+| **Menu Service** | Kelola menu makanan dan minuman | 👨‍🍳 Bagian dapur |
+| **Order Service** | Proses pesanan (2 instance) | 🧾 Pelayan |
+| **Payment Service** | Proses pembayaran | 💰 Kasir |
+| **Monitoring** | Pantau kesehatan semua service | 🔭 Supervisor |
 
 ---
 
 ## 🚀 Daftar Layanan
 
-### Tabel Detail Service
+| Nama Service | Port | Deskripsi | Status |
+|--------------|:----:|-----------|:------:|
+| **Frontend** | `5000` | Aplikasi React untuk customer, dibangun dengan Vite + TypeScript | ✅ |
+| **API Gateway** | `8080` | Pintu masuk semua request API, routing ke service terkait | ✅ |
+| **User Service** | `3000` | Manajemen user, autentikasi, profil | ✅ |
+| **Menu Service** | `3002` | CRUD menu makanan, kategori, harga | ✅ |
+| **Order Service 1** | `3001` | Instance pertama untuk proses pesanan | ✅ |
+| **Order Service 2** | `3005` | Instance kedua untuk load balancing | ✅ |
+| **Payment Service** | `3003` | Proses pembayaran, invoice, riwayat | ✅ |
+| **Monitoring** | `3004` | Health check, metrics, status semua service | ✅ |
+| **Nginx** | `80` | Reverse proxy dan load balancer | ✅ |
 
-| Nama Service | Port | Deskripsi Lengkap | Status |
-|--------------|------|-------------------|--------|
-| **Frontend** | `5000` | Aplikasi React untuk customer, menggunakan Vite + TypeScript | ✅ Production |
-| **API Gateway** | `8080` | Pintu masuk semua request API, routing ke service terkait | ✅ Production |
-| **User Service** | `3000` | Manajemen user, autentikasi, profil | ✅ Production |
-| **Menu Service** | `3002` | CRUD menu makanan, kategori, harga | ✅ Production |
-| **Order Service 1** | `3001` | Instance pertama untuk proses pesanan | ✅ Production |
-| **Order Service 2** | `3005` | Instance kedua untuk load balancing | ✅ Production |
-| **Payment Service** | `3003` | Proses pembayaran, invoice, history | ✅ Production |
-| **Monitoring** | `3004` | Health check, metrics, status semua service | ✅ Production |
-| **Nginx** | `80` | Reverse proxy dan load balancer | ✅ Production |
+<!-- Status ✅ di tabel di atas ditulis sesuai dokumen asli. Periksa ulang: di roadmap, integrasi database masih "dalam pengerjaan". -->
 
 ---
 
 ## 🛠️ Teknologi yang Digunakan
 
-### Frontend Stack
+<table>
+<tr>
+<td width="33%" valign="top">
+
+**🎨 Frontend**
 
 | Teknologi | Versi | Kegunaan |
-|-----------|-------|----------|
-| **React** | 18.x | Library UI untuk membangun interface |
-| **Vite** | 5.x | Build tool yang super cepat |
-| **TypeScript** | 5.x | Superset JavaScript dengan type safety |
-| **TailwindCSS** | 3.x | Utility-first CSS framework |
-| **Axios** | 1.x | HTTP client untuk konsumsi API |
+|---|:---:|---|
+| React | 18.x | Library UI |
+| Vite | 5.x | Build tool cepat |
+| TypeScript | 5.x | Type safety |
+| TailwindCSS | 3.x | Utility CSS |
+| Axios | 1.x | HTTP client |
 
-### Backend Stack
+</td>
+<td width="33%" valign="top">
 
-| Teknologi | Versi | Kegunaan |
-|-----------|-------|----------|
-| **Node.js** | 18+ | Runtime JavaScript di server |
-| **Express.js** | 4.x | Framework web minimalis dan fleksibel |
-| **REST API** | - | Arsitektur API untuk komunikasi |
-
-### Infrastructure & DevOps
+**⚙️ Backend**
 
 | Teknologi | Versi | Kegunaan |
-|-----------|-------|----------|
-| **Docker** | Latest | Kontainerisasi aplikasi |
-| **Docker Compose** | Latest | Orkestrasi multi-container |
-| **Nginx** | Latest | Reverse proxy dan load balancer |
+|---|:---:|---|
+| Node.js | 18+ | Runtime server |
+| Express.js | 4.x | Framework web |
+| REST API | – | Komunikasi antar layanan |
+
+</td>
+<td width="33%" valign="top">
+
+**🏗️ Infrastructure & DevOps**
+
+| Teknologi | Versi | Kegunaan |
+|---|:---:|---|
+| Docker | Latest | Kontainerisasi |
+| Docker Compose | Latest | Orkestrasi multi-container |
+| Nginx | Latest | Reverse proxy & load balancer |
+
+</td>
+</tr>
+</table>
 
 ---
 
 ## 📂 Struktur Proyek
 
-```bash
+```text
 restaurant-microservices-main/
 │
-├── 📁 frontend/                 # Aplikasi React
+├── 📁 frontend/              # Aplikasi React
 │   ├── src/
 │   ├── public/
 │   ├── package.json
 │   ├── Dockerfile
 │   └── vite.config.ts
 │
-├── 📁 gateway/                  # API Gateway
+├── 📁 gateway/               # API Gateway
 │   ├── src/
 │   ├── package.json
 │   └── Dockerfile
 │
-├── 📁 user/                     # User Service
-│   ├── src/
-│   │   └── index.js
+├── 📁 user/                  # User Service
+│   ├── src/index.js
 │   ├── package.json
 │   └── Dockerfile
 │
-├── 📁 menu/                     # Menu Service
-│   ├── src/
-│   ├── package.json
-│   └── Dockerfile
+├── 📁 menu/                  # Menu Service
+├── 📁 payment/               # Payment Service
+├── 📁 monitoring/            # Monitoring Service
+├── 📁 order-service-1/       # Order Service instance 1
+├── 📁 order-service-2/       # Order Service instance 2
 │
-├── 📁 payment/                  # Payment Service
-│   ├── src/
-│   ├── package.json
-│   └── Dockerfile
-│
-├── 📁 monitoring/               # Monitoring Service
-│   ├── src/
-│   ├── package.json
-│   └── Dockerfile
-│
-├── 📁 order-service-1/          # Order Service Instance 1
-│   ├── src/
-│   ├── package.json
-│   └── Dockerfile
-│
-├── 📁 order-service-2/          # Order Service Instance 2
-│   ├── src/
-│   ├── package.json
-│   └── Dockerfile
-│
-├── 📁 nginx/                    # Konfigurasi Nginx
+├── 📁 nginx/                 # Konfigurasi Nginx
 │   ├── nginx.conf
 │   └── Dockerfile
 │
-├── 📄 docker-compose.yml        # Orkestrasi semua container
+├── 📄 docker-compose.yml     # Orkestrasi semua container
 ├── 📄 .gitignore
-└── 📄 README.md                 # Dokumentasi (file ini)
+└── 📄 README.md
 ```
 
-### Penjelasan Struktur
+<details>
+<summary><b>Penjelasan setiap folder</b></summary>
 
-#### 🔹 `frontend/`
-Berisi aplikasi React yang menjadi tampilan untuk pengguna akhir.
+- **`frontend/`**: aplikasi React yang menjadi tampilan untuk pengguna akhir.
+- **`gateway/`**: service yang menerima semua request dari frontend dan meneruskannya ke service yang tepat.
+- **`user/`, `menu/`, `payment/`, `monitoring/`, `order-service-1/`, `order-service-2/`**: masing-masing adalah microservice independen dengan tanggung jawab spesifik.
+- **`nginx/`**: konfigurasi reverse proxy untuk routing HTTP.
+- **`docker-compose.yml`**: file konfigurasi untuk menjalankan semua service sekaligus dengan satu perintah.
 
-#### 🔹 `gateway/`
-Service yang menerima semua request dari frontend dan meneruskannya ke service yang tepat.
-
-#### 🔹 `user/`, `menu/`, `payment/`, `monitoring/`, `order-service-1/`, `order-service-2/`
-Masing-masing adalah microservice independen dengan tanggung jawab spesifik.
-
-#### 🔹 `nginx/`
-Konfigurasi reverse proxy untuk routing HTTP.
-
-#### 🔹 `docker-compose.yml`
-File konfigurasi untuk menjalankan semua service sekaligus dengan satu perintah.
+</details>
 
 ---
 
 ## 🔥 Fitur-Fitur
 
-### ✅ Fitur yang Sudah Diimplementasikan
+### ✅ Sudah Diimplementasikan
 
-| Fitur | Status | Deskripsi |
-|-------|--------|-----------|
-| Arsitektur Microservices | ✅ | Pemisahan service berdasarkan domain |
-| API Gateway Routing | ✅ | Routing otomatis ke service terkait |
-| Docker Containerization | ✅ | Semua service berjalan di container |
-| Nginx Reverse Proxy | ✅ | Load balancing dan routing HTTP |
-| Monitoring Service | ✅ | Health check semua service |
-| Multiple Order Instances | ✅ | 2 instance order service untuk high availability |
-| Frontend Integration | ✅ | React app terintegrasi dengan backend |
-| Health Check Endpoints | ✅ | Setiap service punya endpoint `/health` |
+| Fitur | Deskripsi |
+|-------|-----------|
+| Arsitektur Microservices | Pemisahan service berdasarkan domain |
+| API Gateway Routing | Routing otomatis ke service terkait |
+| Docker Containerization | Semua service berjalan di container |
+| Nginx Reverse Proxy | Routing HTTP dan load balancing |
+| Monitoring Service | Health check semua service |
+| Multiple Order Instances | 2 instance order service |
+| Frontend Integration | React app terintegrasi dengan backend |
+| Health Check Endpoints | Setiap service punya endpoint `/health` |
 
-### 🔄 Fitur dalam Pengembangan
+### 🔄 Dalam Pengembangan
 
-| Fitur | Status | Target |
-|-------|--------|--------|
-| Stock Management | 🔄 | Kelola stok bahan makanan |
-| Database Integration | 🔄 | PostgreSQL untuk persistent data |
-| JWT Authentication | 🔄 | Keamanan dengan token |
-| Admin Dashboard | 🔄 | Panel admin untuk monitoring |
-| Analytics System | 🔄 | Laporan penjualan dan statistik |
+| Fitur | Target |
+|-------|--------|
+| Stock Management | Kelola stok bahan makanan |
+| Database Integration | PostgreSQL untuk data persisten |
+| JWT Authentication | Keamanan dengan token |
+| Admin Dashboard | Panel admin untuk monitoring |
+| Analytics System | Laporan penjualan dan statistik |
 
-### 📋 Fitur Rencana Masa Depan
+### 📋 Rencana Masa Depan
 
-| Fitur | Status | Deskripsi |
-|-------|--------|-----------|
-| Redis Caching | 📋 | Cache untuk performa lebih cepat |
-| Kubernetes | 📋 | Deployment ke K8s |
-| CI/CD Pipeline | 📋 | Otomasi testing dan deployment |
-| Prometheus & Grafana | 📋 | Monitoring dan visualisasi metrics |
-| Auto Scaling | 📋 | Otomatis scale berdasarkan load |
+| Fitur | Deskripsi |
+|-------|-----------|
+| Redis Caching | Cache untuk performa lebih cepat |
+| Kubernetes | Deployment ke K8s |
+| CI/CD Pipeline | Otomasi testing dan deployment |
+| Prometheus & Grafana | Monitoring dan visualisasi metrics |
+| Auto Scaling | Otomatis scale berdasarkan load |
 
 ---
 
 ## ⚙️ Panduan Instalasi
 
-### Prasyarat yang Harus Diinstall
-
-Pastikan komputer Anda sudah terinstall software berikut:
+### 📋 Prasyarat
 
 | Software | Versi Minimum | Link Download |
 |----------|---------------|---------------|
@@ -330,259 +327,199 @@ Pastikan komputer Anda sudah terinstall software berikut:
 | **Node.js** | 18.x atau lebih | [Download Node.js](https://nodejs.org/) |
 | **Git** | Latest | [Download Git](https://git-scm.com/) |
 
-### Cara Cek Versi
+<details>
+<summary><b>🔍 Cek versi terpasang</b></summary>
 
 ```bash
-# Cek versi Docker
 docker --version
-
-# Cek versi Docker Compose
 docker compose version
-
-# Cek versi Node.js
 node --version
-
-# Cek versi Git
 git --version
 ```
 
----
+</details>
 
 ### 📥 Langkah-Langkah Instalasi
 
-#### **Langkah 1: Clone Repository**
-
-Buka terminal/command prompt, lalu jalankan:
+**Langkah 1: Clone repository**
 
 ```bash
-git clone https://github.com/your-username/restaurant-microservices.git
+git clone https://github.com/defrisdoloksaribu/restaurant-microservices-system.git
 ```
 
-> 💡 **Catatan**: Ganti `your-username` dengan username GitHub Anda yang sebenarnya.
-
-#### **Langkah 2: Masuk ke Folder Proyek**
+**Langkah 2: Masuk ke folder proyek**
 
 ```bash
-cd restaurant-microservices-main
+cd restaurant-microservices-system
 ```
 
-#### **Langkah 3: Verifikasi Struktur File**
-
-Pastikan semua folder ada dengan perintah:
+**Langkah 3: Verifikasi struktur**
 
 ```bash
-# Untuk Windows
+# Windows
 dir
 
-# Untuk Linux/Mac
+# Linux / macOS
 ls -la
 ```
 
-Anda harus melihat folder seperti: `frontend`, `gateway`, `user`, `menu`, dll.
+Pastikan folder `frontend`, `gateway`, `user`, `menu`, dan lainnya ada.
+
+> 💡 Repository di atas memakai nama `restaurant-microservices-system` sesuai daftar repositori GitHub. Jika nama folder hasil clone berbeda, sesuaikan perintah `cd`.
 
 ---
 
 ## ▶️ Cara Menjalankan Proyek
 
-### Metode 1: Jalankan Semua Service Sekaligus (Recommended)
-
-#### **Build dan Jalankan**
+### Metode 1: Jalankan semua service sekaligus (Recommended)
 
 ```bash
+# Build dan jalankan
 docker compose up --build
-```
 
-**Penjelasan**:
-- `docker compose up` → Jalankan semua container
-- `--build` → Build ulang image Docker (gunakan saat pertama kali atau ada perubahan kode)
-
-#### **Jalankan di Background**
-
-Jika Anda ingin terminal tetap bisa digunakan:
-
-```bash
+# Jalankan di background
 docker compose up -d
-```
 
-**Penjelasan**:
-- `-d` → Detached mode (berjalan di background)
-
-#### **Lihat Logs**
-
-```bash
+# Lihat logs real-time
 docker compose logs -f
 ```
 
-**Penjelasan**:
-- `-f` → Follow mode (terus update logs real-time)
+| Perintah | Penjelasan |
+|----------|------------|
+| `docker compose up` | Jalankan semua container |
+| `--build` | Build ulang image (pertama kali atau setelah ada perubahan kode) |
+| `-d` | Detached mode, berjalan di background |
+| `logs -f` | Follow mode, log tampil real-time |
 
----
-
-### Metode 2: Jalankan Service Tertentu
-
-Jika Anda hanya ingin menjalankan beberapa service:
+### Metode 2: Jalankan service tertentu
 
 ```bash
-# Jalankan hanya frontend dan gateway
+# Hanya frontend dan gateway
 docker compose up frontend gateway
 
-# Jalankan hanya monitoring
+# Hanya monitoring
 docker compose up monitoring
 ```
 
----
-
-### 🛑 Cara Menghentikan Aplikasi
-
-#### **Stop Semua Container**
+### 🛑 Menghentikan aplikasi
 
 ```bash
+# Stop semua container
 docker compose down
-```
 
-#### **Stop dan Hapus Volume**
-
-```bash
+# Stop dan hapus volume (data persisten ikut terhapus)
 docker compose down -v
-```
 
-**Penjelasan**:
-- `-v` → Hapus juga volume (data persistent)
-
-#### **Stop dan Hapus Image**
-
-```bash
+# Stop dan hapus image
 docker compose down --rmi all
 ```
+
+> ⚠️ `down -v` akan menghapus volume. Gunakan hanya jika data memang ingin dihapus.
 
 ---
 
 ## 🌍 Akses Aplikasi
 
-Setelah semua container berjalan, Anda bisa akses aplikasi melalui browser:
-
-### Daftar URL Akses
-
 | Service | URL | Keterangan |
 |---------|-----|------------|
-| **Nginx Proxy** | [http://localhost](http://localhost) | Entry point utama |
-| **Frontend** | [http://localhost:5000](http://localhost:5000) | Aplikasi React |
-| **API Gateway** | [http://localhost:8080](http://localhost:8080) | Gateway API |
-| **User Service** | [http://localhost:3000](http://localhost:3000) | Service user |
-| **Menu Service** | [http://localhost:3002](http://localhost:3002) | Service menu |
-| **Order Service 1** | [http://localhost:3001](http://localhost:3001) | Service order instance 1 |
-| **Order Service 2** | [http://localhost:3005](http://localhost:3005) | Service order instance 2 |
-| **Payment Service** | [http://localhost:3003](http://localhost:3003) | Service payment |
-| **Monitoring** | [http://localhost:3004](http://localhost:3004) | Service monitoring |
+| **Nginx Proxy** | [http://localhost](http://localhost) | 🚪 Entry point utama |
+| **Frontend** | [http://localhost:5000](http://localhost:5000) | 🎨 Aplikasi React |
+| **API Gateway** | [http://localhost:8080](http://localhost:8080) | 🔀 Gateway API |
+| **User Service** | [http://localhost:3000](http://localhost:3000) | 👥 Service user |
+| **Menu Service** | [http://localhost:3002](http://localhost:3002) | 📋 Service menu |
+| **Order Service 1** | [http://localhost:3001](http://localhost:3001) | 📦 Order instance 1 |
+| **Order Service 2** | [http://localhost:3005](http://localhost:3005) | 📦 Order instance 2 |
+| **Payment Service** | [http://localhost:3003](http://localhost:3003) | 💳 Service payment |
+| **Monitoring** | [http://localhost:3004](http://localhost:3004) | 📊 Service monitoring |
 
-### Testing Akses
-
-Buka browser dan coba akses:
-
-```
-http://localhost:5000
-```
-
-Anda akan melihat frontend aplikasi restoran.
+Untuk tes cepat, buka `http://localhost:5000` di browser.
 
 ---
 
 ## 🔌 Endpoint API
 
-Berikut adalah endpoint yang tersedia di setiap service:
-
-### 1️⃣ User Service (`http://localhost:3000`)
+<details open>
+<summary><b>👥 User Service · <code>localhost:3000</code></b></summary>
 
 | Method | Endpoint | Deskripsi | Response |
-|--------|----------|-----------|----------|
-| `GET` | `/user` | Get semua user | `{ users: [...] }` |
+|:---:|----------|-----------|----------|
+| `GET` | `/user` | Ambil semua user | `{ users: [...] }` |
 | `GET` | `/health` | Health check | `{ status: "OK" }` |
 
-**Contoh Request**:
 ```bash
 curl http://localhost:3000/user
 ```
 
----
+</details>
 
-### 2️⃣ Menu Service (`http://localhost:3002`)
+<details>
+<summary><b>📋 Menu Service · <code>localhost:3002</code></b></summary>
 
 | Method | Endpoint | Deskripsi | Response |
-|--------|----------|-----------|----------|
-| `GET` | `/menu` | Get semua menu | `{ menus: [...] }` |
+|:---:|----------|-----------|----------|
+| `GET` | `/menu` | Ambil semua menu | `{ menus: [...] }` |
 | `GET` | `/health` | Health check | `{ status: "OK" }` |
 
-**Contoh Request**:
 ```bash
 curl http://localhost:3002/menu
 ```
 
----
+</details>
 
-### 3️⃣ Order Service (`http://localhost:3001` atau `3005`)
+<details>
+<summary><b>📦 Order Service · <code>localhost:3001</code> atau <code>3005</code></b></summary>
 
 | Method | Endpoint | Deskripsi | Response |
-|--------|----------|-----------|----------|
-| `GET` | `/order` | Get semua order | `{ orders: [...] }` |
+|:---:|----------|-----------|----------|
+| `GET` | `/order` | Ambil semua order | `{ orders: [...] }` |
 | `GET` | `/health` | Health check | `{ status: "OK" }` |
 
-**Contoh Request**:
 ```bash
 curl http://localhost:3001/order
 ```
 
----
+</details>
 
-### 4️⃣ Payment Service (`http://localhost:3003`)
+<details>
+<summary><b>💳 Payment Service · <code>localhost:3003</code></b></summary>
 
 | Method | Endpoint | Deskripsi | Response |
-|--------|----------|-----------|----------|
-| `GET` | `/payment` | Get payment info | `{ payments: [...] }` |
+|:---:|----------|-----------|----------|
+| `GET` | `/payment` | Ambil info pembayaran | `{ payments: [...] }` |
 | `GET` | `/health` | Health check | `{ status: "OK" }` |
 
-**Contoh Request**:
 ```bash
 curl http://localhost:3003/payment
 ```
 
----
+</details>
 
-### 5️⃣ Monitoring Service (`http://localhost:3004`)
+<details>
+<summary><b>📊 Monitoring Service · <code>localhost:3004</code></b></summary>
 
 | Method | Endpoint | Deskripsi | Response |
-|--------|----------|-----------|----------|
-| `GET` | `/monitoring` | Get status semua service | `{ services: [...] }` |
+|:---:|----------|-----------|----------|
+| `GET` | `/monitoring` | Status semua service | `{ services: [...] }` |
 | `GET` | `/health` | Health check | `{ status: "OK" }` |
 
-**Contoh Request**:
 ```bash
 curl http://localhost:3004/monitoring
 ```
 
----
+</details>
 
 ### ❤️ Health Check Semua Service
 
-Setiap service memiliki endpoint health check:
-
 ```bash
-# User Service
-curl http://localhost:3000/health
-
-# Menu Service
-curl http://localhost:3002/health
-
-# Order Service
-curl http://localhost:3001/health
-
-# Payment Service
-curl http://localhost:3003/health
-
-# Monitoring Service
-curl http://localhost:3004/health
+curl http://localhost:3000/health   # User
+curl http://localhost:3002/health   # Menu
+curl http://localhost:3001/health   # Order
+curl http://localhost:3003/health   # Payment
+curl http://localhost:3004/health   # Monitoring
 ```
 
-**Response**:
+Contoh response:
+
 ```json
 {
   "status": "OK",
@@ -595,483 +532,322 @@ curl http://localhost:3004/health
 
 ## 🐳 Perintah Docker
 
-### Melihat Status Container
+<details open>
+<summary><b>📊 Status dan log</b></summary>
 
 ```bash
-# Lihat container yang sedang berjalan
-docker compose ps
-
-# Lihat semua container (termasuk yang stopped)
-docker compose ps -a
-```
-
----
-
-### Melihat Logs
-
-```bash
-# Lihat semua logs
-docker compose logs
-
-# Lihat logs real-time
-docker compose logs -f
-
-# Lihat logs service tertentu
+docker compose ps             # container yang berjalan
+docker compose ps -a          # termasuk yang berhenti
+docker compose logs           # semua log
 docker compose logs -f gateway
-
-# Lihat 100 baris terakhir
 docker compose logs --tail=100
 ```
 
----
+</details>
 
-### Restart Service
+<details>
+<summary><b>🔁 Restart dan rebuild</b></summary>
 
 ```bash
-# Restart semua service
-docker compose restart
-
-# Restart service tertentu
-docker compose restart user
-
-# Restart beberapa service
+docker compose restart                 # semua service
 docker compose restart user menu payment
+
+docker compose up --build              # rebuild semua
+docker compose up --build monitoring   # rebuild satu service
+docker compose build --no-cache        # rebuild tanpa cache
 ```
 
----
+</details>
 
-### Rebuild Service
-
-```bash
-# Rebuild semua service
-docker compose up --build
-
-# Rebuild service tertentu
-docker compose up --build monitoring
-
-# Rebuild tanpa cache
-docker compose build --no-cache
-```
-
----
-
-### Masuk ke Container
+<details>
+<summary><b>🔧 Masuk ke container dan resource</b></summary>
 
 ```bash
-# Masuk ke container user
 docker compose exec user sh
-
-# Masuk ke container frontend
 docker compose exec frontend sh
-
-# Jalankan command di container
 docker compose exec user npm --version
+
+docker stats
+docker stats user gateway
 ```
 
----
+</details>
 
-### Menghapus Container dan Image
+<details>
+<summary><b>🧹 Hapus container, volume, dan image</b></summary>
 
 ```bash
-# Hapus semua container
 docker compose down
-
-# Hapus container dan volume
 docker compose down -v
-
-# Hapus container, volume, dan image
 docker compose down -v --rmi all
-
-# Hapus semua (termasuk orphan)
 docker compose down -v --rmi all --remove-orphans
 ```
 
----
-
-### Monitoring Resource
-
-```bash
-# Lihat penggunaan resource
-docker stats
-
-# Lihat resource container tertentu
-docker stats user gateway
-```
+</details>
 
 ---
 
 ## 📈 Konsep Skalabilitas
 
-### Apa itu Skalabilitas?
-
 **Skalabilitas** adalah kemampuan sistem untuk menangani peningkatan beban dengan menambah resource.
-
-### Jenis Skalabilitas
 
 | Jenis | Penjelasan | Contoh |
 |-------|------------|--------|
-| **Vertical Scaling** | Menambah resource (CPU, RAM) pada satu server | Upgrade server dari 2 core ke 8 core |
-| **Horizontal Scaling** | Menambah jumlah server/instance | Dari 1 instance jadi 5 instance |
+| **Vertical Scaling** | Menambah resource (CPU, RAM) pada satu server | Upgrade dari 2 core ke 8 core |
+| **Horizontal Scaling** | Menambah jumlah server atau instance | Dari 1 instance jadi 5 instance |
 
-Proyek ini menggunakan **Horizontal Scaling** ✅
+> ✅ Proyek ini menggunakan **Horizontal Scaling**.
 
----
+### 🧱 Fitur skalabilitas dalam proyek
 
-### Fitur Skalabilitas dalam Proyek
+1. **Multiple Order Service instances**: 2 instance Order Service (port 3001 dan 3005). Jika traffic tinggi, request bisa didistribusikan ke keduanya.
+2. **Stateless services**: service tidak menyimpan state di memory, sehingga mudah di-scale.
+3. **API Gateway**: berfungsi sebagai load balancer yang mendistribusikan request.
+4. **Docker-based**: menambah instance semudah menjalankan container baru.
 
-#### 1. **Multiple Order Service Instances**
-
-Dalam proyek ini, ada 2 instance Order Service:
-- Order Service 1 (Port 3001)
-- Order Service 2 (Port 3005)
-
-Jika traffic tinggi, request akan didistribusikan ke kedua instance.
-
-#### 2. **Stateless Services**
-
-Semua service tidak menyimpan state di memory, sehingga bisa di-scale dengan mudah.
-
-#### 3. **API Gateway**
-
-Gateway berfungsi sebagai **load balancer** yang mendistribusikan request.
-
-#### 4. **Docker-Based**
-
-Dengan Docker, menambah instance semudah menjalankan container baru.
-
----
-
-### Cara Scale Service
-
-#### **Scale Order Service menjadi 5 Instance**
+### 🧪 Cara scale service
 
 ```bash
+# Order Service menjadi 5 instance
 docker compose up --scale order-service-1=5
-```
 
-#### **Scale User Service menjadi 3 Instance**
-
-```bash
+# User Service menjadi 3 instance
 docker compose up --scale user=3
-```
 
-#### **Scale Multiple Service**
-
-```bash
+# Beberapa service sekaligus
 docker compose up --scale user=3 --scale order-service-1=5
 ```
 
----
-
-### Monitoring Saat Scale
-
-Setelah scale, cek status:
+Setelah scale, cek hasilnya:
 
 ```bash
-# Lihat semua container
 docker compose ps
-
-# Monitor resource
 docker stats
 ```
+
+> ⚠️ Service yang di-scale tidak boleh memakai port host yang tetap (mis. `3001:3001`), karena instance kedua akan bentrok port. Gunakan port internal saja dan biarkan Gateway/Nginx yang meneruskan request.
 
 ---
 
 ## 🗺️ Roadmap Pengembangan
 
-### 🟢 Phase 1: Foundation (SELESAI ✅)
+### 🟢 Phase 1: Foundation (Selesai)
 
-| Fitur | Status | Keterangan |
-|-------|--------|------------|
-| Core Microservices | ✅ | User, Menu, Order, Payment, Monitoring |
-| API Gateway | ✅ | Routing dan load balancing |
-| Docker Infrastructure | ✅ | Containerization semua service |
-| Reverse Proxy | ✅ | Nginx sebagai entry point |
-| Monitoring Service | ✅ | Health check dan status |
+| Fitur | Keterangan |
+|-------|------------|
+| Core Microservices | User, Menu, Order, Payment, Monitoring |
+| API Gateway | Routing dan load balancing |
+| Docker Infrastructure | Containerization semua service |
+| Reverse Proxy | Nginx sebagai entry point |
+| Monitoring Service | Health check dan status |
 
----
+### 🟡 Phase 2: Enhancement (Sedang Dikerjakan)
 
-### 🟡 Phase 2: Enhancement (SEDANG DIKERJAKAN 🔄)
+| Fitur | Target |
+|-------|--------|
+| PostgreSQL Integration | Q2 2024 |
+| JWT Authentication | Q2 2024 |
+| Admin Dashboard | Q2 2024 |
+| Stock Management | Q3 2024 |
+| Order History | Q3 2024 |
 
-| Fitur | Status | Target Selesai |
-|-------|--------|----------------|
-| PostgreSQL Integration | 🔄 | Q2 2024 |
-| JWT Authentication | 🔄 | Q2 2024 |
-| Admin Dashboard | 🔄 | Q2 2024 |
-| Stock Management | 🔄 | Q3 2024 |
-| Order History | 🔄 | Q3 2024 |
+- **Database**: menyimpan data persisten
+- **JWT**: keamanan autentikasi
+- **Admin dashboard**: kelola semua data
+- **Stock management**: tracking bahan baku
 
-**Penjelasan**:
-- Database untuk menyimpan data persistent
-- JWT untuk keamanan autentikasi
-- Dashboard admin untuk kelola semua data
-- Stock management untuk tracking bahan baku
+### 🔵 Phase 3: Advanced Features (Rencana)
 
----
+| Fitur | Target |
+|-------|--------|
+| Redis Caching | Q4 2024 |
+| Kubernetes Deployment | Q4 2024 |
+| CI/CD Pipeline | Q4 2024 |
+| Prometheus & Grafana | Q1 2025 |
+| Auto Scaling | Q1 2025 |
+| Message Queue (RabbitMQ) | Q1 2025 |
 
-### 🔵 Phase 3: Advanced Features (RENCANA 📋)
+- **Redis**: cache untuk query yang sering diakses
+- **Kubernetes**: orkestrasi yang lebih lanjut
+- **CI/CD**: otomasi testing dan deployment
+- **Prometheus/Grafana**: monitoring dan visualisasi
+- **Auto scaling**: scale otomatis berdasarkan load
+- **Message queue**: komunikasi asinkron antar service
 
-| Fitur | Status | Target Selesai |
-|-------|--------|----------------|
-| Redis Caching | 📋 | Q4 2024 |
-| Kubernetes Deployment | 📋 | Q4 2024 |
-| CI/CD Pipeline | 📋 | Q4 2024 |
-| Prometheus & Grafana | 📋 | Q1 2025 |
-| Auto Scaling | 📋 | Q1 2025 |
-| Message Queue (RabbitMQ) | 📋 | Q1 2025 |
+### 🟣 Phase 4: Production Ready (Masa Depan)
 
-**Penjelasan**:
-- **Redis**: Cache untuk query yang sering diakses
-- **Kubernetes**: Orchestration yang lebih advanced
-- **CI/CD**: Otomasi testing dan deployment
-- **Prometheus/Grafana**: Monitoring dan visualisasi
-- **Auto Scaling**: Scale otomatis berdasarkan load
-- **Message Queue**: Komunikasi asynchronous antar service
+| Fitur | Target |
+|-------|--------|
+| Security Hardening | Q2 2025 |
+| Performance Optimization | Q2 2025 |
+| Load Testing | Q2 2025 |
+| Disaster Recovery | Q3 2025 |
+| Multi-Region Deployment | Q3 2025 |
 
----
-
-### 🟣 Phase 4: Production Ready (MASA DEPAN 🚀)
-
-| Fitur | Status | Target |
-|-------|--------|--------|
-| Security Hardening | 📋 | Q2 2025 |
-| Performance Optimization | 📋 | Q2 2025 |
-| Load Testing | 📋 | Q2 2025 |
-| Disaster Recovery | 📋 | Q3 2025 |
-| Multi-Region Deployment | 📋 | Q3 2025 |
+<!-- Target Q2 2024 dan Q3 2024 sudah lewat (sekarang 2026). Perbarui tanggal target atau hapus. -->
 
 ---
 
 ## 🔧 Troubleshooting
 
-### ❌ Problem 1: Port Sudah Digunakan
+<details>
+<summary><b>❌ Port sudah digunakan</b></summary>
 
-**Error**:
-```
-Error: bind: address already in use
-```
+**Error:** `bind: address already in use`
 
-**Solusi**:
 ```bash
-# Cek port yang digunakan (Windows)
+# Windows
 netstat -ano | findstr :3000
 
-# Cek port yang digunakan (Linux/Mac)
+# Linux / macOS
 lsof -i :3000
 
-# Matikan process yang menggunakan port
+# Matikan proses (ganti <PID>)
 kill -9 <PID>
 ```
 
----
+</details>
 
-### ❌ Problem 2: Docker Compose Tidak Ditemukan
+<details>
+<summary><b>❌ <code>docker compose</code> tidak ditemukan</b></summary>
 
-**Error**:
-```
-command not found: docker compose
-```
+**Error:** `command not found: docker compose`
 
-**Solusi**:
+Di Windows dan macOS, Docker Compose sudah termasuk dalam Docker Desktop. Di Linux, install Docker Compose plugin sesuai dokumentasi resmi: https://docs.docker.com/compose/install/
+
+</details>
+
+<details>
+<summary><b>❌ Container terus restart</b></summary>
+
+**Status:** `Restarting`
+
 ```bash
-# Install Docker Compose
-# Windows/Mac: sudah include dalam Docker Desktop
-# Linux:
-sudo curl -L "https://github.com/docker/compose/releases/download/v2.20.0/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
-sudo chmod +x /usr/local/bin/docker-compose
+docker compose logs <nama-service>
+docker compose up --build <nama-service>
 ```
 
----
+</details>
 
-### ❌ Problem 3: Container Terus Restart
+<details>
+<summary><b>❌ Cannot connect to service</b></summary>
 
-**Error**:
-Container status `Restarting`
+**Error:** `ECONNREFUSED` atau `Connection refused`
 
-**Solusi**:
 ```bash
-# Lihat logs untuk cari error
-docker compose logs <service-name>
-
-# Contoh
-docker compose logs user
-
-# Rebuild image
-docker compose up --build <service-name>
-```
-
----
-
-### ❌ Problem 4: Cannot Connect to Service
-
-**Error**:
-`ECONNREFUSED` atau `Connection refused`
-
-**Solusi**:
-```bash
-# 1. Pastikan semua container running
 docker compose ps
-
-# 2. Cek network
 docker network ls
-docker network inspect restaurant-microservices-main_default
-
-# 3. Restart semua service
+docker network inspect restaurant-microservices-system_default
 docker compose restart
 ```
 
----
+</details>
 
-### ❌ Problem 5: Docker Out of Space
+<details>
+<summary><b>❌ Docker kehabisan ruang disk</b></summary>
 
-**Error**:
-```
-no space left on device
-```
+**Error:** `no space left on device`
 
-**Solusi**:
 ```bash
-# Hapus unused container
 docker container prune
-
-# Hapus unused image
 docker image prune
-
-# Hapus semua unused resources
 docker system prune -a
-
-# Lihat penggunaan disk
 docker system df
 ```
 
----
+</details>
 
-### ❌ Problem 6: Frontend Tidak Load
+<details>
+<summary><b>❌ Frontend tidak tampil</b></summary>
 
-**Solusi**:
 ```bash
-# 1. Cek logs frontend
 docker compose logs frontend
-
-# 2. Rebuild frontend
 docker compose up --build frontend
-
-# 3. Clear browser cache
-# Tekan Ctrl + Shift + Delete di browser
-
-# 4. Akses langsung tanpa nginx
-http://localhost:5000
 ```
 
----
+Bersihkan cache browser (Ctrl + Shift + Delete), lalu coba akses langsung `http://localhost:5000` tanpa Nginx.
 
-### 🆘 Cara Mendapatkan Bantuan
+</details>
 
-Jika masalah masih berlanjut:
+### 🆘 Minta bantuan
 
-1. **Buat Issue di GitHub**
-   ```
-   https://github.com/your-username/restaurant-microservices/issues
-   ```
+Buat issue di [GitHub Issues](https://github.com/defrisdoloksaribu/restaurant-microservices-system/issues) dan sertakan:
 
-2. **Sertakan Informasi**:
-   - Versi Docker: `docker --version`
-   - Versi Docker Compose: `docker compose version`
-   - OS: Windows/Mac/Linux
-   - Logs error: `docker compose logs`
+- Versi Docker: `docker --version`
+- Versi Docker Compose: `docker compose version`
+- OS: Windows / macOS / Linux
+- Log error: `docker compose logs`
 
 ---
 
 ## 👨‍💻 Kontributor
 
-### Author
+**Defris Doloksaribu**
+Computer Technology Student · Microservices & DevOps Enthusiast
 
-**Defris Doloksaribu**  
-Computer Technology Student | Microservices & DevOps Enthusiast
+[![GitHub](https://img.shields.io/badge/GitHub-defrisdoloksaribu-0b1422?style=flat-square&logo=github&logoColor=white)](https://github.com/defrisdoloksaribu)
+[![Email](https://img.shields.io/badge/Email-defrisdoloksaribu%40gmail.com-0b1422?style=flat-square&logo=gmail&logoColor=ea4335)](mailto:defrisdoloksaribu@gmail.com)
 
-GitHub: [defrisdoloksaribu](https://github.com/defrisdoloksaribu)  
-Email: defrisdoloksaribu@gmail.com
-### Cara Berkontribusi
+### 🤝 Cara berkontribusi
 
-Kami sangat terbuka untuk kontribusi! Berikut langkahnya:
-
-1. **Fork Repository**
+1. **Fork** repository (tombol Fork di GitHub).
+2. **Clone** fork kamu:
    ```bash
-   # Klik tombol "Fork" di GitHub
+   git clone https://github.com/<username-kamu>/restaurant-microservices-system.git
    ```
-
-2. **Clone Fork Anda**
-   ```bash
-   git clone https://github.com/your-username/restaurant-microservices.git
-   ```
-
-3. **Buat Branch Baru**
+3. **Buat branch**:
    ```bash
    git checkout -b feature/fitur-baru
    ```
-
-4. **Commit Changes**
+4. **Commit**:
    ```bash
    git add .
    git commit -m "Menambahkan fitur baru"
    ```
-
-5. **Push ke GitHub**
+5. **Push**:
    ```bash
    git push origin feature/fitur-baru
    ```
-
-6. **Buat Pull Request**
-   - Buka repository di GitHub
-   - Klik "New Pull Request"
-   - Jelaskan perubahan yang Anda buat
+6. **Buka Pull Request** di GitHub dan jelaskan perubahanmu.
 
 ---
 
-## ## 📞 Kontak
+## 📞 Kontak
 
 | Platform | Link |
 |----------|------|
 | 📧 Email | defrisdoloksaribu@gmail.com |
 | 🐙 GitHub | [github.com/defrisdoloksaribu](https://github.com/defrisdoloksaribu) |
 
+---
+
 ## 📄 Lisensi
 
 Proyek ini dilisensikan di bawah **MIT License**.
 
-### Apa yang Boleh Dilakukan?
-
-✅ Gunakan untuk proyek komersial  
-✅ Modifikasi sesuai kebutuhan  
-✅ Distribusikan ulang  
-✅ Gunakan untuk pembelajaran  
-
-### Yang Harus Dilakukan
-
-⚠️ Sertakan copyright notice  
-⚠️ Sertakan lisensi MIT  
+- ✅ Gunakan untuk proyek komersial
+- ✅ Modifikasi sesuai kebutuhan
+- ✅ Distribusikan ulang
+- ✅ Gunakan untuk pembelajaran
+- ⚠️ Sertakan copyright notice dan lisensi MIT
 
 ---
 
-## 🎓 Pembelajaran
-
-### Yang Bisa Dipelajari dari Proyek Ini
+## 🎓 Yang Bisa Dipelajari
 
 | Konsep | Level | Keterangan |
-|--------|-------|------------|
-| **Microservices Architecture** | ⭐⭐⭐ | Pemisahan service berdasarkan domain |
-| **Docker Containerization** | ⭐⭐⭐ | Membuat dan manage container |
-| **API Gateway Pattern** | ⭐⭐ | Routing dan load balancing |
-| **Reverse Proxy** | ⭐⭐ | Nginx configuration |
-| **RESTful API** | ⭐⭐ | Desain API yang baik |
-| **React Frontend** | ⭐⭐ | Modern frontend development |
-| **DevOps Practices** | ⭐⭐⭐ | CI/CD, monitoring, scaling |
+|--------|:-----:|------------|
+| Microservices Architecture | ⭐⭐⭐ | Pemisahan service berdasarkan domain |
+| Docker Containerization | ⭐⭐⭐ | Membuat dan mengelola container |
+| API Gateway Pattern | ⭐⭐ | Routing dan load balancing |
+| Reverse Proxy | ⭐⭐ | Konfigurasi Nginx |
+| RESTful API | ⭐⭐ | Desain API yang baik |
+| React Frontend | ⭐⭐ | Pengembangan frontend modern |
+| DevOps Practices | ⭐⭐⭐ | CI/CD, monitoring, scaling |
 
 ---
 
 ## 📚 Referensi
-
-### Dokumentasi Resmi
 
 - [Docker Documentation](https://docs.docker.com/)
 - [Docker Compose Documentation](https://docs.docker.com/compose/)
@@ -1079,31 +855,26 @@ Proyek ini dilisensikan di bawah **MIT License**.
 - [Node.js Documentation](https://nodejs.org/en/docs/)
 - [React Documentation](https://react.dev/)
 - [Express.js Documentation](https://expressjs.com/)
-
-### Tutorial Recommended
-
-- [Microservices Architecture by Martin Fowler](https://martinfowler.com/articles/microservices.html)
+- [Microservices oleh Martin Fowler](https://martinfowler.com/articles/microservices.html)
 - [Docker for Beginners](https://docker-curriculum.com/)
-- [Nginx Tutorial](https://nginx.org/en/docs/beginners_guide.html)
+- [Nginx Beginner's Guide](https://nginx.org/en/docs/beginners_guide.html)
 
 ---
 
-## 🎉 Terima Kasih
+<div align="center">
 
-Terima kasih telah menggunakan **Restaurant Microservices Platform**!
+### 🎉 Terima kasih sudah mampir!
 
-Jika proyek ini bermanfaat, jangan lupa:
+⭐ Star repository ini · 🔔 Watch untuk update · 🍴 Fork untuk eksperimen · 📢 Bagikan ke teman developer
 
-⭐ **Star repository ini di GitHub**  
-🔔 **Watch untuk update terbaru**  
-🍴 **Fork untuk eksperimen sendiri**  
-📢 **Share ke teman-teman developer**  
+<br>
 
----
 © 2026 Defris Doloksaribu. All rights reserved.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Made%20with-Node.js-339933?style=for-the-badge&logo=node.js" />
-  <img src="https://img.shields.io/badge/Powered%20by-Docker-2496ED?style=for-the-badge&logo=docker" />
-  <img src="https://img.shields.io/badge/UI-React-61DAFB?style=for-the-badge&logo=react" />
-</p>
+<br>
+
+![Node.js](https://img.shields.io/badge/Made%20with-Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Docker](https://img.shields.io/badge/Powered%20by-Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![React](https://img.shields.io/badge/UI-React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+
+</div>
