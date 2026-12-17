@@ -1,6 +1,6 @@
 <div align="center">
 
-![Platform Microservices Restoran](assets/header.svg)
+![Platform Microservices Restoran](header.svg)
 
 <br>
 
